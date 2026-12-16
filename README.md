@@ -1,4 +1,12 @@
+# Medical Insurance Cost Prediction
 
+## 🛠️ Local Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/PG123-ops/insurance_cost_analysis_prediction.git
+cd insurance_cost_analysis_prediction
 ```
 
 ### 2. Create a Virtual Environment
